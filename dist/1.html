@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paynicle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+
+  <body
+    class="font-sans text-base min-h-screen text-white bg-primary flex flex-col justify-between"
+  >
+  <a
+			href="2.html"
+			class="fixed top-20 right-6 w-12 h-12 bg-scarlet hover:bg-red-600 rounded-full flex items-center justify-center shadow-lg transition-colors duration-300 z-50"
+			title="Next page"
+		>
+			<svg
+				xmlns="http://www.w3.org/2000/svg"
+				width="20"
+				height="20"
+				viewBox="0 0 24 24"
+				fill="none"
+				class="text-white"
+			>
+				<path
+					d="M8.5 5L15.5 12L8.5 19"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+			</svg>
+		</a>
+    <main class="step-main">
+      <div class="step_container grid gap-6">
+        <div
+          class="flex justify-between items-center gap-10 bg-mine_shaft p-4 l:rounded-6xl w-full font-semibold sm:text-lg l:static fixed top-0 z-10 left-0"
+        >
+          <div class="flex gap-4 s:gap-6 items-center">
+            <div class="w-[2.875rem] h-[2.875rem] bg-white rounded-6xl"></div>
+            <h3>BlackGame.casino</h3>
+          </div>
+          <div>
+            <p class="flex-shrink-0 text-end">$3 500</p>
+          </div>
+        </div>
+
+        <div
+          class="bg-blur bg-[#ffffff05] p-0 l:p-6 rounded-4xl grid gap-8 l:gap-12 shadow-3xl mt-28 l:mt-0"
+        >
+          <div class="flex l:flex-row flex-col items-start l:gap-4">
+            <div
+              class="l:p-6 p-4 grid l:max-w-[16.875rem] l:h-[21.25rem] flex-shrink-0 rounded-t-3xl l:rounded-3xl text-primary l:text-white bg-white w-full l:bg-[#171717] shadow-2xl"
+            >
+              <div class="flex items-center gap-2 h-5">
+                <div class="step_nav-item bg-scarlet opacity-100"></div>
+                <div class="step_nav-item"></div>
+                <div class="step_nav-item"></div>
+              </div>
+              <div class="grid gap-4 mt-auto">
+                <h3 class="text-2xxx font-bold opacity-14 hidden l:block">
+                  01
+                </h3>
+                <p class="text-lg l:text-2xx font-semibold">
+                  Выберите метод оплаты
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="grid sm:grid-cols-2 gap-4 w-full l:px-0 px-4 l:pt-0 pt-6"
+              id="step_oneStart"
+            >
+              <div class="step_one-item">
+                <svg
+                  id="selected_icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="17"
+                  viewBox="0 0 18 17"
+                  fill="none"
+                >
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0ZM13.374 6.44583L8.38021 11.4573C8.22083 11.6167 7.99062 11.7229 7.76042 11.7229C7.53021 11.7229 7.3 11.6344 7.14062 11.4573L4.62604 8.94271C4.27187 8.58854 4.27187 8.03958 4.62604 7.68542C4.98021 7.33125 5.52917 7.33125 5.88333 7.68542L7.76042 9.5625L12.1344 5.18854C12.4885 4.83437 13.0375 4.83437 13.3917 5.18854C13.7281 5.54271 13.7281 6.09167 13.374 6.44583Z"
+                    fill="#FF3314"
+                  />
+                </svg>
+                <div class="flex items-center gap-s">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="38"
+                    height="38"
+                    viewBox="0 0 38 38"
+                    fill="none"
+                  >
+                    <rect width="38" height="38" rx="19" fill="white" />
+                    <path
+                      d="M19.0018 7C20.6653 7 21.188 8.17145 21.6266 9.34106C21.8108 9.83773 26.1336 21.4604 26.2636 21.8093C26.2982 21.9066 26.2748 22.0663 26.1224 22.1242C25.969 22.1811 23.723 23.0386 23.5986 23.0845C23.4743 23.1313 23.3349 23.0633 23.2901 22.9412C23.2433 22.821 22.311 20.2871 22.2063 20.0044H15.7992C15.6982 20.2871 14.7548 22.8265 14.7127 22.9412C14.6697 23.0578 14.5359 23.1368 14.4032 23.0845C14.2704 23.0331 12.0159 22.1756 11.8813 22.1242C11.7523 22.0746 11.6933 21.9305 11.7382 21.8093C11.8972 21.3741 16.1546 9.9378 16.3715 9.34106C16.7941 8.18889 17.3346 7 19.0018 7ZM11.396 27.7969C11.2613 27.7969 11.1538 27.907 11.1538 28.0411V30.7576C11.1538 30.8917 11.2613 31 11.396 31H26.6011C26.7386 31 26.8461 30.8917 26.8461 30.7576V28.0411C26.8461 27.907 26.7386 27.7969 26.6011 27.7969H11.396ZM18.9869 10.7953L16.8213 17.1804H21.188L19.0149 10.7953H18.9869Z"
+                      fill="#EE2A23"
+                    />
+                  </svg>
+                  <div class="grid">
+                    <p class="font-semibold">Альфа-Банк</p>
+                    <p class="text-sm opacity-60 sm:hidden">
+                      Перевод по номеру телефона
+                    </p>
+                  </div>
+                </div>
+                <p class="text-sm opacity-60 hidden sm:block">
+                  Перевод по номеру телефона
+                </p>
+              </div>
+              <div class="step_one-item">
+                <svg
+                  id="selected_icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="17"
+                  viewBox="0 0 18 17"
+                  fill="none"
+                >
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0ZM13.374 6.44583L8.38021 11.4573C8.22083 11.6167 7.99062 11.7229 7.76042 11.7229C7.53021 11.7229 7.3 11.6344 7.14062 11.4573L4.62604 8.94271C4.27187 8.58854 4.27187 8.03958 4.62604 7.68542C4.98021 7.33125 5.52917 7.33125 5.88333 7.68542L7.76042 9.5625L12.1344 5.18854C12.4885 4.83437 13.0375 4.83437 13.3917 5.18854C13.7281 5.54271 13.7281 6.09167 13.374 6.44583Z"
+                    fill="#FF3314"
+                  />
+                </svg>
+                <div class="flex items-center gap-s">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="38"
+                    height="38"
+                    viewBox="0 0 38 38"
+                    fill="none"
+                  >
+                    <rect width="38" height="38" rx="19" fill="white" />
+                    <path
+                      d="M19.0018 7C20.6653 7 21.188 8.17145 21.6266 9.34106C21.8108 9.83773 26.1336 21.4604 26.2636 21.8093C26.2982 21.9066 26.2748 22.0663 26.1224 22.1242C25.969 22.1811 23.723 23.0386 23.5986 23.0845C23.4743 23.1313 23.3349 23.0633 23.2901 22.9412C23.2433 22.821 22.311 20.2871 22.2063 20.0044H15.7992C15.6982 20.2871 14.7548 22.8265 14.7127 22.9412C14.6697 23.0578 14.5359 23.1368 14.4032 23.0845C14.2704 23.0331 12.0159 22.1756 11.8813 22.1242C11.7523 22.0746 11.6933 21.9305 11.7382 21.8093C11.8972 21.3741 16.1546 9.9378 16.3715 9.34106C16.7941 8.18889 17.3346 7 19.0018 7ZM11.396 27.7969C11.2613 27.7969 11.1538 27.907 11.1538 28.0411V30.7576C11.1538 30.8917 11.2613 31 11.396 31H26.6011C26.7386 31 26.8461 30.8917 26.8461 30.7576V28.0411C26.8461 27.907 26.7386 27.7969 26.6011 27.7969H11.396ZM18.9869 10.7953L16.8213 17.1804H21.188L19.0149 10.7953H18.9869Z"
+                      fill="#EE2A23"
+                    />
+                  </svg>
+                  <div class="grid">
+                    <p class="font-semibold">Альфа-Банк</p>
+                    <p class="text-sm opacity-60 sm:hidden">
+                      Перевод по номеру телефона
+                    </p>
+                  </div>
+                </div>
+                <p class="text-sm opacity-60 hidden sm:block">
+                  Перевод по номеру телефона
+                </p>
+              </div>
+              <div class="step_one-item">
+                <svg
+                  id="selected_icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="17"
+                  viewBox="0 0 18 17"
+                  fill="none"
+                >
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0ZM13.374 6.44583L8.38021 11.4573C8.22083 11.6167 7.99062 11.7229 7.76042 11.7229C7.53021 11.7229 7.3 11.6344 7.14062 11.4573L4.62604 8.94271C4.27187 8.58854 4.27187 8.03958 4.62604 7.68542C4.98021 7.33125 5.52917 7.33125 5.88333 7.68542L7.76042 9.5625L12.1344 5.18854C12.4885 4.83437 13.0375 4.83437 13.3917 5.18854C13.7281 5.54271 13.7281 6.09167 13.374 6.44583Z"
+                    fill="#FF3314"
+                  />
+                </svg>
+                <div class="flex items-center gap-s">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="38"
+                    height="38"
+                    viewBox="0 0 38 38"
+                    fill="none"
+                  >
+                    <rect width="38" height="38" rx="19" fill="white" />
+                    <path
+                      d="M19.0018 7C20.6653 7 21.188 8.17145 21.6266 9.34106C21.8108 9.83773 26.1336 21.4604 26.2636 21.8093C26.2982 21.9066 26.2748 22.0663 26.1224 22.1242C25.969 22.1811 23.723 23.0386 23.5986 23.0845C23.4743 23.1313 23.3349 23.0633 23.2901 22.9412C23.2433 22.821 22.311 20.2871 22.2063 20.0044H15.7992C15.6982 20.2871 14.7548 22.8265 14.7127 22.9412C14.6697 23.0578 14.5359 23.1368 14.4032 23.0845C14.2704 23.0331 12.0159 22.1756 11.8813 22.1242C11.7523 22.0746 11.6933 21.9305 11.7382 21.8093C11.8972 21.3741 16.1546 9.9378 16.3715 9.34106C16.7941 8.18889 17.3346 7 19.0018 7ZM11.396 27.7969C11.2613 27.7969 11.1538 27.907 11.1538 28.0411V30.7576C11.1538 30.8917 11.2613 31 11.396 31H26.6011C26.7386 31 26.8461 30.8917 26.8461 30.7576V28.0411C26.8461 27.907 26.7386 27.7969 26.6011 27.7969H11.396ZM18.9869 10.7953L16.8213 17.1804H21.188L19.0149 10.7953H18.9869Z"
+                      fill="#EE2A23"
+                    />
+                  </svg>
+                  <div class="grid">
+                    <p class="font-semibold">Альфа-Банк</p>
+                    <p class="text-sm opacity-60 sm:hidden">
+                      Перевод по номеру телефона
+                    </p>
+                  </div>
+                </div>
+                <p class="text-sm opacity-60 hidden sm:block">
+                  Перевод по номеру телефона
+                </p>
+              </div>
+              <div class="step_one-item">
+                <svg
+                  id="selected_icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="17"
+                  viewBox="0 0 18 17"
+                  fill="none"
+                >
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0ZM13.374 6.44583L8.38021 11.4573C8.22083 11.6167 7.99062 11.7229 7.76042 11.7229C7.53021 11.7229 7.3 11.6344 7.14062 11.4573L4.62604 8.94271C4.27187 8.58854 4.27187 8.03958 4.62604 7.68542C4.98021 7.33125 5.52917 7.33125 5.88333 7.68542L7.76042 9.5625L12.1344 5.18854C12.4885 4.83437 13.0375 4.83437 13.3917 5.18854C13.7281 5.54271 13.7281 6.09167 13.374 6.44583Z"
+                    fill="#FF3314"
+                  />
+                </svg>
+                <div class="flex items-center gap-s">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="38"
+                    height="38"
+                    viewBox="0 0 38 38"
+                    fill="none"
+                  >
+                    <rect width="38" height="38" rx="19" fill="white" />
+                    <path
+                      d="M19.0018 7C20.6653 7 21.188 8.17145 21.6266 9.34106C21.8108 9.83773 26.1336 21.4604 26.2636 21.8093C26.2982 21.9066 26.2748 22.0663 26.1224 22.1242C25.969 22.1811 23.723 23.0386 23.5986 23.0845C23.4743 23.1313 23.3349 23.0633 23.2901 22.9412C23.2433 22.821 22.311 20.2871 22.2063 20.0044H15.7992C15.6982 20.2871 14.7548 22.8265 14.7127 22.9412C14.6697 23.0578 14.5359 23.1368 14.4032 23.0845C14.2704 23.0331 12.0159 22.1756 11.8813 22.1242C11.7523 22.0746 11.6933 21.9305 11.7382 21.8093C11.8972 21.3741 16.1546 9.9378 16.3715 9.34106C16.7941 8.18889 17.3346 7 19.0018 7ZM11.396 27.7969C11.2613 27.7969 11.1538 27.907 11.1538 28.0411V30.7576C11.1538 30.8917 11.2613 31 11.396 31H26.6011C26.7386 31 26.8461 30.8917 26.8461 30.7576V28.0411C26.8461 27.907 26.7386 27.7969 26.6011 27.7969H11.396ZM18.9869 10.7953L16.8213 17.1804H21.188L19.0149 10.7953H18.9869Z"
+                      fill="#EE2A23"
+                    />
+                  </svg>
+                  <div class="grid">
+                    <p class="font-semibold">Альфа-Банк</p>
+                    <p class="text-sm opacity-60 sm:hidden">
+                      Перевод по номеру телефона
+                    </p>
+                  </div>
+                </div>
+                <p class="text-sm opacity-60 hidden sm:block">
+                  Перевод по номеру телефона
+                </p>
+              </div>
+              <div class="step_one-item">
+                <svg
+                  id="selected_icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="17"
+                  viewBox="0 0 18 17"
+                  fill="none"
+                >
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0ZM13.374 6.44583L8.38021 11.4573C8.22083 11.6167 7.99062 11.7229 7.76042 11.7229C7.53021 11.7229 7.3 11.6344 7.14062 11.4573L4.62604 8.94271C4.27187 8.58854 4.27187 8.03958 4.62604 7.68542C4.98021 7.33125 5.52917 7.33125 5.88333 7.68542L7.76042 9.5625L12.1344 5.18854C12.4885 4.83437 13.0375 4.83437 13.3917 5.18854C13.7281 5.54271 13.7281 6.09167 13.374 6.44583Z"
+                    fill="#FF3314"
+                  />
+                </svg>
+                <div class="flex items-center gap-s">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="38"
+                    height="38"
+                    viewBox="0 0 38 38"
+                    fill="none"
+                  >
+                    <rect width="38" height="38" rx="19" fill="white" />
+                    <path
+                      d="M19.0018 7C20.6653 7 21.188 8.17145 21.6266 9.34106C21.8108 9.83773 26.1336 21.4604 26.2636 21.8093C26.2982 21.9066 26.2748 22.0663 26.1224 22.1242C25.969 22.1811 23.723 23.0386 23.5986 23.0845C23.4743 23.1313 23.3349 23.0633 23.2901 22.9412C23.2433 22.821 22.311 20.2871 22.2063 20.0044H15.7992C15.6982 20.2871 14.7548 22.8265 14.7127 22.9412C14.6697 23.0578 14.5359 23.1368 14.4032 23.0845C14.2704 23.0331 12.0159 22.1756 11.8813 22.1242C11.7523 22.0746 11.6933 21.9305 11.7382 21.8093C11.8972 21.3741 16.1546 9.9378 16.3715 9.34106C16.7941 8.18889 17.3346 7 19.0018 7ZM11.396 27.7969C11.2613 27.7969 11.1538 27.907 11.1538 28.0411V30.7576C11.1538 30.8917 11.2613 31 11.396 31H26.6011C26.7386 31 26.8461 30.8917 26.8461 30.7576V28.0411C26.8461 27.907 26.7386 27.7969 26.6011 27.7969H11.396ZM18.9869 10.7953L16.8213 17.1804H21.188L19.0149 10.7953H18.9869Z"
+                      fill="#EE2A23"
+                    />
+                  </svg>
+                  <div class="grid">
+                    <p class="font-semibold">Альфа-Банк</p>
+                    <p class="text-sm opacity-60 sm:hidden">
+                      Перевод по номеру телефона
+                    </p>
+                  </div>
+                </div>
+                <p class="text-sm opacity-60 hidden sm:block">
+                  Перевод по номеру телефона
+                </p>
+              </div>
+              <div class="step_one-item">
+                <svg
+                  id="selected_icon"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="18"
+                  height="17"
+                  viewBox="0 0 18 17"
+                  fill="none"
+                >
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0Z"
+                    fill="white"
+                  />
+                  <path
+                    d="M9 0C4.30729 0 0.5 3.80729 0.5 8.5C0.5 13.1927 4.30729 17 9 17C13.6927 17 17.5 13.1927 17.5 8.5C17.5 3.80729 13.6927 0 9 0ZM13.374 6.44583L8.38021 11.4573C8.22083 11.6167 7.99062 11.7229 7.76042 11.7229C7.53021 11.7229 7.3 11.6344 7.14062 11.4573L4.62604 8.94271C4.27187 8.58854 4.27187 8.03958 4.62604 7.68542C4.98021 7.33125 5.52917 7.33125 5.88333 7.68542L7.76042 9.5625L12.1344 5.18854C12.4885 4.83437 13.0375 4.83437 13.3917 5.18854C13.7281 5.54271 13.7281 6.09167 13.374 6.44583Z"
+                    fill="#FF3314"
+                  />
+                </svg>
+                <div class="flex items-center gap-s">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="38"
+                    height="38"
+                    viewBox="0 0 38 38"
+                    fill="none"
+                  >
+                    <rect width="38" height="38" rx="19" fill="white" />
+                    <path
+                      d="M19.0018 7C20.6653 7 21.188 8.17145 21.6266 9.34106C21.8108 9.83773 26.1336 21.4604 26.2636 21.8093C26.2982 21.9066 26.2748 22.0663 26.1224 22.1242C25.969 22.1811 23.723 23.0386 23.5986 23.0845C23.4743 23.1313 23.3349 23.0633 23.2901 22.9412C23.2433 22.821 22.311 20.2871 22.2063 20.0044H15.7992C15.6982 20.2871 14.7548 22.8265 14.7127 22.9412C14.6697 23.0578 14.5359 23.1368 14.4032 23.0845C14.2704 23.0331 12.0159 22.1756 11.8813 22.1242C11.7523 22.0746 11.6933 21.9305 11.7382 21.8093C11.8972 21.3741 16.1546 9.9378 16.3715 9.34106C16.7941 8.18889 17.3346 7 19.0018 7ZM11.396 27.7969C11.2613 27.7969 11.1538 27.907 11.1538 28.0411V30.7576C11.1538 30.8917 11.2613 31 11.396 31H26.6011C26.7386 31 26.8461 30.8917 26.8461 30.7576V28.0411C26.8461 27.907 26.7386 27.7969 26.6011 27.7969H11.396ZM18.9869 10.7953L16.8213 17.1804H21.188L19.0149 10.7953H18.9869Z"
+                      fill="#EE2A23"
+                    />
+                  </svg>
+                  <div class="grid">
+                    <p class="font-semibold">Альфа-Банк</p>
+                    <p class="text-sm opacity-60 sm:hidden">
+                      Перевод по номеру телефона
+                    </p>
+                  </div>
+                </div>
+                <p class="text-sm opacity-60 hidden sm:block">
+                  Перевод по номеру телефона
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="hidden gap-6 w-full l:px-0 px-4 l:pt-0 pt-6"
+              id="step_oneFinish"
+            >
+              <div class="grid gap-4">
+                <p class="text-lg font-semibold">Помните об условиях платежа</p>
+                <div class="grid gap-[1.375rem]">
+                  <div class="step_oneFinish-item">
+                    <div class="step_oneFinish-item--num">1</div>
+                    <p>Совершайте перевод одной операцией</p>
+                  </div>
+                  <div class="step_oneFinish-item">
+                    <div class="step_oneFinish-item--num">2</div>
+                    <p>Не оставляйте комментарий к переводу</p>
+                  </div>
+                  <div class="step_oneFinish-item">
+                    <div class="step_oneFinish-item--num">3</div>
+                    <p>Переводите точную сумму для быстрого пополнения</p>
+                  </div>
+                </div>
+              </div>
+              <div class="flex items-center gap-6">
+                <div
+                  class="relative w-[1.625rem] h-[1.625rem]"
+                  id="step_oneFinish-checkbox-wrapper"
+                >
+                  <input
+                    type="checkbox"
+                    id="step_oneFinish-checkbox"
+                    class="w-[1.625rem] h-[1.625rem] border-[0.094rem] hover:opacity-100 opacity-40 outline-none select-none bg-transparent appearance-none rounded-lg cursor-pointer checked:bg-white checked:opacity-100 duration-300"
+                    id="step_oneFinish-checkbox"
+                  />
+                  <svg
+                    id="step_oneFinish-checkbox-icon"
+                    class="absolute top-0 pointer-events-none hidden"
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="26"
+                    height="26"
+                    viewBox="0 0 26 26"
+                    fill="none"
+                  >
+                    <path
+                      d="M7.21094 12.6094L10.9248 16.8857L18.7886 9.11426"
+                      stroke="#1A1A1A"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                    />
+                  </svg>
+                </div>
+                <label
+                  class="text-sm xs:text-base"
+                  for="step_oneFinish-checkbox"
+                  >Я согласен с
+                  <a
+                    class="text-scarlet duration-300 border-b border-b-transparent hover:border-b-scarlet"
+                    href="#"
+                    >Правилами использования платформы Paynicle</a
+                  ></label
+                >
+              </div>
+            </div>
+          </div>
+          <div
+            class="flex md:flex-row flex-col md:items-stretch gap-8 md:gap-12 justify-between l:pb-0 l:px-0 px-4 pb-4"
+          >
+            <div class="hidden" id="step_oneFinish-info">
+              <div
+                class="flex mb-2 md:mb-0 gap-4 md:justify-start justify-between items-center text-1xx font-semibold"
+              >
+                <p>К оплате:</p>
+                <span>$3 500</span>
+              </div>
+              <div
+                class="flex gap-4 md:justify-start justify-between items-center"
+              >
+                <p>Комиссия</p>
+                <span class="font-semibold">$0</span>
+              </div>
+            </div>
+            <div class="flex items-stretch gap-8 sm:gap-12 md:ml-auto">
+              <button
+                id="btn_stepOne-prev"
+                class="hidden items-center gap-4 font-semibold group disabled:pointer-events-none disabled:opacity-40"
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                >
+                  <path
+                    d="M12 1.25C17.93 1.25 22.75 6.07 22.75 12C22.75 17.93 17.93 22.75 12 22.75C6.07 22.75 1.25 17.93 1.25 12C1.25 6.07 6.07 1.25 12 1.25Z"
+                    class="fill-none group-hover:fill-white"
+                    stroke="white"
+                  />
+                  <path
+                    d="M13.2599 7.71984C13.4499 7.71984 13.6399 7.78984 13.7899 7.93984C14.0799 8.22984 14.0799 8.70984 13.7899 8.99984L10.7899 11.9998L13.7899 14.9998C14.0799 15.2898 14.0799 15.7698 13.7899 16.0598C13.4999 16.3498 13.0199 16.3498 12.7299 16.0598L9.19995 12.5298C8.90995 12.2398 8.90995 11.7598 9.19995 11.4698L12.7299 7.93984C12.8799 7.78984 13.0699 7.71984 13.2599 7.71984Z"
+                    class="fill-white group-hover:fill-[#1A1A1A]"
+                  />
+                </svg>
+                Назад
+              </button>
+              <button
+                disabled
+                id="btn_stepOne-next"
+                class="py-[0.313rem] border border-transparent pl-[1.625rem] pr-[0.313rem] bg-scarlet flex items-center justify-between gap-[1.625rem] w-full md:w-fit rounded-5xl font-semibold duration-300 hover:bg-strawberry disabled:pointer-events-none disabled:bg-transparent disabled:border-disabled"
+              >
+                <span class="w-full text-center text-sm xs:text-base">
+                  Продолжить
+                </span>
+                <div
+                  class="w-[2.625rem] h-[2.625rem] bg-[#FF5238] rounded-6xl flex items-center justify-center flex-shrink-0"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                  >
+                    <path
+                      d="M12 22.75C6.07 22.75 1.25 17.93 1.25 12C1.25 6.07 6.07 1.25 12 1.25C17.93 1.25 22.75 6.07 22.75 12C22.75 17.93 17.93 22.75 12 22.75ZM12 2.75C6.9 2.75 2.75 6.9 2.75 12C2.75 17.1 6.9 21.25 12 21.25C17.1 21.25 21.25 17.1 21.25 12C21.25 6.9 17.1 2.75 12 2.75Z"
+                      fill="white"
+                    />
+                    <path
+                      d="M10.74 16.2802C10.55 16.2802 10.36 16.2102 10.21 16.0602C9.91999 15.7702 9.91999 15.2902 10.21 15.0002L13.21 12.0002L10.21 9.00016C9.91999 8.71016 9.91999 8.23016 10.21 7.94016C10.5 7.65016 10.98 7.65016 11.27 7.94016L14.8 11.4702C15.09 11.7602 15.09 12.2402 14.8 12.5302L11.27 16.0602C11.12 16.2102 10.93 16.2802 10.74 16.2802Z"
+                      fill="white"
+                    />
+                  </svg>
+                </div>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="flex xs:flex-row flex-col gap-6 items-center justify-between font-medium text-sm"
+        >
+          <button
+            class="flex items-center gap-3 p-3 border border-disabled rounded-5xl duration-300 hover:bg-white bg-transparent hover:border-white group disabled:pointer-events-none disabled:opacity-40 w-full xs:w-fit justify-center xs:justify-start"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="group-hover:[&_*]:fill-primary"
+            >
+              <g clip-path="url(#clip0_1_242)">
+                <path
+                  d="M12 0C18.6274 0 24 5.37258 24 12C24 18.6274 18.6274 24 12 24C5.37258 24 0 18.6274 0 12C0 5.37258 5.37258 0 12 0ZM17.7129 6.80762C17.527 6.73704 17.2139 6.84016 17.2031 6.84375C17.136 6.86789 5.84078 10.9285 5.19238 11.3799C5.05296 11.4766 5.00566 11.5335 4.98242 11.5996C4.87024 11.9213 5.21973 12.0645 5.21973 12.0645L8.14844 13.0186C8.19747 13.027 8.24824 13.0241 8.2959 13.0098C8.96186 12.5892 14.9945 8.77914 15.3467 8.64844C15.4014 8.63185 15.4423 8.65064 15.4316 8.68848C15.2891 9.17904 10.0767 13.814 10.0498 13.8379C10.0456 13.8428 9.99928 13.8977 10.0078 13.9424C10.01 13.9603 10.0161 13.9787 10.0254 13.9941C10.0348 14.0094 10.0477 14.0231 10.0625 14.0332C10.3673 14.2371 11.1626 14.772 12.0195 15.3633L9.7373 16.793C9.73427 16.8178 9.63614 17.6695 10.5127 16.793C11.1391 16.1665 11.748 15.642 12.0527 15.3857C13.0588 16.0804 14.1419 16.848 14.6094 17.25C14.6877 17.3259 14.7811 17.3864 14.8828 17.4258C14.9844 17.465 15.0933 17.483 15.2021 17.4795C15.6357 17.4632 15.7638 16.9973 15.7695 16.9756C15.7695 16.9756 17.8401 8.64591 17.9102 7.52637C17.917 7.4173 17.9258 7.3465 17.9268 7.27148C17.9303 7.18492 17.9217 7.0979 17.9014 7.01367C17.891 6.96587 17.868 6.92084 17.835 6.88477C17.8019 6.84876 17.7596 6.82208 17.7129 6.80762Z"
+                  fill="white"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_1_242">
+                  <rect width="24" height="24" fill="white" />
+                </clipPath>
+              </defs>
+            </svg>
+            <p class="group-hover:text-primary">Связаться с нами</p>
+          </button>
+          <div
+            class="p-3 gap-2 flex items-center justify-between xs:justify-center cursor-pointer relative shadow-3xl rounded-6xl bg-blur bg-[#ffffff05] min-w-[7.5rem] xs:w-[7.5rem] w-full"
+            id="dropdown_language"
+          >
+            <p id="dropdown_active-language">Русский</p>
+            <svg
+              width="14"
+              height="9"
+              viewBox="0 0 14 9"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M13 1L7 7L1 1"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <ul
+              class="absolute green_shadow bg-white rounded-2xl hidden bottom-14 sm:bottom-auto sm:top-[calc(100%+10px)] w-full right-0 xs:w-[11.063rem] p-4 gap-4 text-lg text-primary"
+              id="dropdown_language-list"
+            >
+              <li class="lang_dropdown-li" data-language="Русский">Русский</li>
+              <li class="lang_dropdown-li" data-language="Українська">
+                Українська
+              </li>
+              <li class="lang_dropdown-li" data-language="English">English</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="/dist/step.js"></script>
+  </body>
+</html>

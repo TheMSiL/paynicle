@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paynicle</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./output.css" />
+  </head>
+
+  <body
+    class="font-sans text-base min-h-screen text-white bg-primary flex flex-col justify-between"
+  >
+  <a
+			href="fail.html"
+			class="fixed top-20 right-6 w-12 h-12 bg-scarlet hover:bg-red-600 rounded-full flex items-center justify-center shadow-lg transition-colors duration-300 z-50"
+			title="Next page"
+		>
+			<svg
+				xmlns="http://www.w3.org/2000/svg"
+				width="20"
+				height="20"
+				viewBox="0 0 24 24"
+				fill="none"
+				class="text-white"
+			>
+				<path
+					d="M8.5 5L15.5 12L8.5 19"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+				/>
+			</svg>
+		</a>
+    <main class="step-main">
+      <div class="step_container grid gap-6">
+        <div
+          class="flex justify-between items-center gap-10 bg-mine_shaft p-4 l:rounded-6xl w-full font-semibold sm:text-lg l:static fixed top-0 z-10 left-0"
+        >
+          <div class="flex gap-4 s:gap-6 items-center">
+            <div class="w-[2.875rem] h-[2.875rem] bg-white rounded-6xl"></div>
+            <h3>BlackGame.casino</h3>
+          </div>
+          <div>
+            <p class="flex-shrink-0 text-end">$3 500</p>
+            <span class="opacity-50 font-normal sm:block hidden"
+              >Комиссия: $0</span
+            >
+          </div>
+        </div>
+
+        <div
+          class="bg-blur bg-[#ffffff05] p-0 l:p-6 rounded-4xl grid gap-8 l:gap-12 shadow-3xl mt-28 l:mt-0"
+        >
+          <div class="flex l:flex-row flex-col items-start l:gap-4">
+            <div
+              class="l:p-6 p-4 grid l:max-w-[16.875rem] l:h-[21.25rem] flex-shrink-0 rounded-t-3xl l:rounded-3xl text-primary l:text-white bg-white w-full l:bg-[#171717] shadow-2xl"
+            >
+              <div class="flex items-center gap-2 h-5">
+                <div class="step_nav-item bg-scarlet opacity-100"></div>
+                <div class="step_nav-item bg-scarlet opacity-100"></div>
+                <div class="step_nav-item bg-scarlet opacity-100"></div>
+              </div>
+              <div class="grid gap-4 mt-auto">
+                <h3 class="text-2xxx font-bold opacity-14 hidden l:block">
+                  03
+                </h3>
+                <p class="text-lg l:text-2xx font-semibold">
+                  Подтверждение оплаты
+                </p>
+              </div>
+            </div>
+            <div
+              class="grid justify-items-center w-full l:max-w-[29.375rem] l:p-0 p-4 mx-auto"
+            >
+              <img src="/assets/success.png" alt="" />
+              <div class="grid gap-2 text-center mb-12">
+                <h3 class="text-[#BFF164] font-semibold text-lg">
+                  Платеж успешно подтвержден
+                </h3>
+                <p class="opacity-70">
+                  Платеж завершен, Вы можете создать новый на сайте магазина.
+                  Если у вас есть вопросы, обратитесь в поддержку
+                </p>
+              </div>
+              <div class="flex items-center w-full justify-between gap-6">
+                <div
+                  class="flex s:flex-row flex-col s:items-center gap-2 s:gap-6 font-semibold cursor-pointer group"
+                >
+                  <div
+                    class="w-11 h-11 rounded-6xl bg-shaft flex items-center justify-center group-hover:bg-white duration-300"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="18"
+                      height="20"
+                      viewBox="0 0 18 20"
+                      fill="none"
+                      class="group-hover:[&_path]:fill-primary duration-300"
+                    >
+                      <path
+                        d="M14.1271 0.584961C12.3057 0.584961 10.8096 2.05757 10.8096 3.85059C10.8096 4.13423 10.8525 4.41322 10.9227 4.67627L6.14444 7.72852C5.54841 7.17116 4.75298 6.81934 3.87312 6.81934C2.05169 6.81934 0.555664 8.29193 0.555664 10.085C0.555664 11.878 2.05166 13.3506 3.87312 13.3506C4.76018 13.3506 5.56584 13.0068 6.16332 12.4414L10.9227 15.4936C10.851 15.7593 10.8096 16.0326 10.8096 16.3193C10.8096 18.1123 12.3057 19.585 14.1271 19.585C15.9485 19.585 17.4446 18.1123 17.4446 16.3193C17.4446 14.5263 15.9485 13.0537 14.1271 13.0537C13.2472 13.0537 12.4518 13.4055 11.8558 13.9629L7.07749 10.9106C7.14773 10.6476 7.19059 10.3686 7.19059 10.085C7.19059 9.79821 7.14921 9.52492 7.07749 9.25928L11.8369 6.20703C12.4344 6.77247 13.2401 7.11621 14.1271 7.11621C15.9485 7.11621 17.4446 5.6436 17.4446 3.85059C17.4446 2.05757 15.9485 0.584961 14.1271 0.584961ZM14.1271 2.36621C14.9706 2.36621 15.635 3.02025 15.635 3.85059C15.635 4.68092 14.9706 5.33496 14.1271 5.33496C13.2836 5.33496 12.6192 4.68092 12.6192 3.85059C12.6192 3.02025 13.2836 2.36621 14.1271 2.36621ZM3.87312 8.60059C4.71663 8.60059 5.38106 9.25461 5.38106 10.085C5.38106 10.9153 4.7166 11.5693 3.87312 11.5693C3.02965 11.5693 2.36519 10.9153 2.36519 10.085C2.36519 9.25461 3.02961 8.60059 3.87312 8.60059ZM14.1271 14.835C14.9706 14.835 15.635 15.489 15.635 16.3193C15.635 17.1497 14.9706 17.8037 14.1271 17.8037C13.2836 17.8037 12.6192 17.1497 12.6192 16.3193C12.6192 15.489 13.2836 14.835 14.1271 14.835Z"
+                        fill="white"
+                      />
+                    </svg>
+                  </div>
+                  <p>Поделиться</p>
+                </div>
+                <div
+                  class="flex s:flex-row flex-col s:items-center gap-2 s:gap-6 font-semibold cursor-pointer group"
+                >
+                  <div
+                    class="w-11 h-11 rounded-6xl bg-shaft flex items-center justify-center group-hover:bg-white duration-300"
+                  >
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="22"
+                      height="18"
+                      viewBox="0 0 22 18"
+                      fill="none"
+                      class="group-hover:[&_path]:fill-primary duration-300"
+                    >
+                      <path
+                        d="M0.972656 10.4902C1.50961 10.4904 1.94336 10.924 1.94336 11.4609V14.9775C1.94337 15.5373 2.39528 15.9893 2.95508 15.9893H19.0459C19.6019 15.9893 20.0586 15.5373 20.0586 14.9775V11.4609C20.0586 10.9244 20.4909 10.491 21.0273 10.4902C21.5644 10.4902 21.998 10.9239 21.998 11.4609V14.9775C21.998 16.6038 20.675 17.9306 19.0449 17.9307H2.95508C1.3288 17.9307 0.00196396 16.6076 0.00195312 14.9775V11.4609C0.00195312 10.9239 0.435597 10.4902 0.972656 10.4902ZM11.002 0.240234C11.5389 0.240243 11.9725 0.673039 11.9727 1.20996V10.4883L15.4912 6.96875C15.869 6.58971 16.4832 6.58983 16.8623 6.96875C17.2414 7.34659 17.2414 7.96075 16.8623 8.33984L11.6865 13.5156C11.4983 13.7062 11.2497 13.7997 11.001 13.7998C10.7521 13.7998 10.5053 13.7064 10.3145 13.5156H10.3174L5.1416 8.33984C4.7625 7.96201 4.7625 7.34785 5.1416 6.96875C5.51945 6.58985 6.13366 6.58972 6.5127 6.96875L10.0312 10.4883V1.20996C10.0314 0.673034 10.465 0.240234 11.002 0.240234Z"
+                        fill="white"
+                      />
+                    </svg>
+                  </div>
+                  <p>Скачать чек</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="l:px-0 px-4">
+            <div class="l:w-full h-[0.063rem] bg-white opacity-20"></div>
+          </div>
+          <div
+            class="flex flex-col sm:flex-row l:items-center justify-between gap-6 l:px-0 px-4 l:pb-0 pb-4"
+          >
+            <div class="flex items-center gap-4 font-semibold text-1xx">
+              <p>Оплачено:</p>
+              <span>$3 500</span>
+            </div>
+            <button
+              id="return-btn"
+              class="hover:bg-white hover:text-primary px-8 py-[0.813rem] sm:py-[0.938rem] flex items-center gap-6 duration-300 bg-shaft border-shaft text-white rounded-5xl border hover:border-white font-semibold disabled:text-[#949494] disabled:bg-shaft disabled:border-shaft disabled:pointer-events-none"
+            >
+              <span class="l:w-fit w-full"> Вернуться на сайт </span>
+              <div class="w-[1.875rem] h-[1.875rem] relative">
+                <svg viewBox="0 0 30 30" class="circle w-[1.875rem] h-[1.875rem]">
+                  <path
+                    class="fill-none stroke-primary stroke-2"
+                    d="M15 2.5
+                      a 12.5 12.5 0 0 1 0 25
+                      a 12.5 12.5 0 0 1 0 -25"
+                  />
+                  <path
+                    class="progress fill-none stroke-scarlet stroke-2"
+                    d="M15 2.5
+                      a 12.5 12.5 0 0 1 0 25
+                      a 12.5 12.5 0 0 1 0 -25"
+                  />
+                </svg>
+                <span id="countdown" class="absolute top-1/2 left-1/2 text-sm"
+                  >10</span
+                >
+              </div>
+            </button>
+          </div>
+        </div>
+        <div
+          class="flex xs:flex-row flex-col gap-6 items-center justify-between font-medium text-sm"
+        >
+          <button
+            class="flex items-center gap-3 p-3 border border-disabled rounded-5xl duration-300 hover:bg-white bg-transparent hover:border-white group disabled:pointer-events-none disabled:opacity-40 w-full xs:w-fit justify-center xs:justify-start"
+          >
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              class="group-hover:[&_*]:fill-primary"
+            >
+              <g clip-path="url(#clip0_1_242)">
+                <path
+                  d="M12 0C18.6274 0 24 5.37258 24 12C24 18.6274 18.6274 24 12 24C5.37258 24 0 18.6274 0 12C0 5.37258 5.37258 0 12 0ZM17.7129 6.80762C17.527 6.73704 17.2139 6.84016 17.2031 6.84375C17.136 6.86789 5.84078 10.9285 5.19238 11.3799C5.05296 11.4766 5.00566 11.5335 4.98242 11.5996C4.87024 11.9213 5.21973 12.0645 5.21973 12.0645L8.14844 13.0186C8.19747 13.027 8.24824 13.0241 8.2959 13.0098C8.96186 12.5892 14.9945 8.77914 15.3467 8.64844C15.4014 8.63185 15.4423 8.65064 15.4316 8.68848C15.2891 9.17904 10.0767 13.814 10.0498 13.8379C10.0456 13.8428 9.99928 13.8977 10.0078 13.9424C10.01 13.9603 10.0161 13.9787 10.0254 13.9941C10.0348 14.0094 10.0477 14.0231 10.0625 14.0332C10.3673 14.2371 11.1626 14.772 12.0195 15.3633L9.7373 16.793C9.73427 16.8178 9.63614 17.6695 10.5127 16.793C11.1391 16.1665 11.748 15.642 12.0527 15.3857C13.0588 16.0804 14.1419 16.848 14.6094 17.25C14.6877 17.3259 14.7811 17.3864 14.8828 17.4258C14.9844 17.465 15.0933 17.483 15.2021 17.4795C15.6357 17.4632 15.7638 16.9973 15.7695 16.9756C15.7695 16.9756 17.8401 8.64591 17.9102 7.52637C17.917 7.4173 17.9258 7.3465 17.9268 7.27148C17.9303 7.18492 17.9217 7.0979 17.9014 7.01367C17.891 6.96587 17.868 6.92084 17.835 6.88477C17.8019 6.84876 17.7596 6.82208 17.7129 6.80762Z"
+                  fill="white"
+                />
+              </g>
+              <defs>
+                <clipPath id="clip0_1_242">
+                  <rect width="24" height="24" fill="white" />
+                </clipPath>
+              </defs>
+            </svg>
+            <p class="group-hover:text-primary">Связаться с нами</p>
+          </button>
+          <div
+            class="p-3 gap-2 flex items-center justify-between xs:justify-center cursor-pointer relative shadow-3xl rounded-6xl bg-blur bg-[#ffffff05] min-w-[7.5rem] xs:w-[7.5rem] w-full"
+            id="dropdown_language"
+          >
+            <p id="dropdown_active-language">Русский</p>
+            <svg
+              width="14"
+              height="9"
+              viewBox="0 0 14 9"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M13 1L7 7L1 1"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+            <ul
+              class="absolute green_shadow bg-white rounded-2xl hidden bottom-14 sm:top-[calc(100%+10px)] w-full right-0 xs:w-[11.063rem] p-4 gap-4 text-lg text-primary"
+              id="dropdown_language-list"
+            >
+              <li class="lang_dropdown-li" data-language="Русский">Русский</li>
+              <li class="lang_dropdown-li" data-language="Українська">
+                Українська
+              </li>
+              <li class="lang_dropdown-li" data-language="English">English</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="/dist/step.js"></script>
+  </body>
+</html>

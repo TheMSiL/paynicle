@@ -1,0 +1,198 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@font-face {
+  font-family: "Gilroy";
+  src: url(/assets/fonts/Gilroy-Regular.woff);
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Gilroy";
+  src: url(/assets/fonts/Gilroy-Medium.woff);
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Gilroy";
+  src: url(/assets/fonts/Gilroy-Semibold.woff);
+  font-weight: 600;
+}
+
+@font-face {
+  font-family: "Gilroy";
+  src: url(/assets/fonts/Gilroy-Bold.woff);
+  font-weight: 700;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+@layer components {
+  .app_container {
+    @apply 2xl:max-w-[90rem] xl:max-w-[75rem] max-w-full sm:px-0 px-5 sm:max-w-[85%] w-full mx-auto;
+  }
+
+  .content_container {
+    @apply 2xl:max-w-[60.5rem] mx-auto 2xl:mb-[7.875rem];
+  }
+
+  .step_container {
+    @apply l:max-w-[54rem] mx-auto w-full;
+  }
+
+  .step-main {
+    @apply l:px-0 px-6 l:pt-8 pb-8 sm:pb-44 flex-1 pt-0;
+  }
+
+  .lang_dropdown-li {
+    @apply cursor-pointer hover:font-semibold duration-300;
+  }
+
+  .step_nav-item {
+    @apply rounded-6xl opacity-[0.14] bg-shaft l:bg-white w-6 h-[0.188rem];
+  }
+
+  .step_one-item {
+    @apply rounded-2xx border border-light_grey p-3 sm:p-4 grid gap-s cursor-pointer duration-300 hover:border-white relative;
+  }
+
+  #selected_icon {
+    @apply absolute top-4 right-4 hidden;
+  }
+
+  .step_oneFinish-item {
+    @apply rounded-3xl bg-shaft p-4 flex text-sm xs:text-base items-center gap-4 sm:gap-6;
+  }
+
+  .step_oneFinish-item--num {
+    @apply bg-white text-scarlet font-semibold w-9 h-9 flex items-center justify-center rounded-6xl flex-shrink-0 text-base;
+  }
+
+  .step_two-item {
+    @apply rounded-3xl border border-light_grey p-4;
+  }
+
+}
+
+@layer utilities {
+  .main {
+    background: url("/assets/background.png") no-repeat center top;
+    background-size: cover;
+  }
+
+  @media (max-width: 1230px) {
+    .main {
+      background: url("/assets/background.png") no-repeat right top;
+      background-size: cover;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .main {
+      background: url("/assets/mobile.png") no-repeat right top;
+      background-size: cover;
+    }
+  }
+
+  .step-main {
+    background: url("/assets/stepsBg.png") no-repeat center center;
+    background-size: cover;
+  }
+
+  @media (max-width: 900px) {
+    .step-main {
+      background: url("/assets/stepsBgMob.png") no-repeat center center;
+      background-size: cover;
+    }
+  }
+
+  @media (max-width: 640px) {
+    .step-main {
+      background: url("/assets/mobileSteps.png") no-repeat center center;
+      background-size: cover;
+    }
+  }
+
+  .bg-blur {
+    backdrop-filter: blur(10px);
+  }
+
+  .green_shadow {
+    box-shadow: 0px 4px 30px 0px #1c4344;
+  }
+
+  .valid {
+    @apply border-[#20C66B];
+  }
+
+  .invalid {
+    @apply border-flamingo;
+  }
+
+  .step_one-item.selected {
+    @apply bg-shaft border-white;
+  }
+
+  .step_one-item.selected #selected_icon {
+    @apply block;
+  }
+
+  .step_checkbox {
+    width: 26px;
+    height: 26px;
+    cursor: pointer;
+    border: 1.5px solid white;
+    appearance: none;
+    opacity: 0.4;
+    border-radius: 8px;
+  }
+
+  #terms_payment.active {
+    @apply border-white max-h-[400px];
+  }
+
+  #step_twoConfirm.active {
+    @apply text-white bg-shaft border-shaft hover:bg-shaft hover:border-shaft;
+  }
+
+  #step_twoConfirm.active svg {
+    @apply block;
+  }
+
+  .radio_stepTwo {
+    @apply w-6 h-6 cursor-pointer appearance-none border-[0.094rem] border-white opacity-40 rounded-full transition-all duration-300 flex items-center justify-center p-[2px] relative;
+  }
+
+  .radio_stepTwo::before {
+    @apply w-3 h-3 bg-transparent absolute rounded-[50%] top-1/2 left-1/2 duration-300;
+    content: "";
+    transform: translate(-50%, -50%);
+  }
+
+  .radio_stepTwo:hover {
+    @apply opacity-100;
+  }
+  .radio_stepTwo:checked {
+    @apply opacity-100;
+  }
+  .radio_stepTwo:checked::before {
+    @apply bg-white;
+  }
+
+  .circle .progress {
+    stroke-dasharray: 100;
+    stroke-dashoffset: 100;
+    transition: 1s linear;
+  }
+
+  #countdown {
+    transform: translate(-50%, -50%);
+  }
+}
